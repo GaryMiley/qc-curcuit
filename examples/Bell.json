@@ -1,0 +1,36 @@
+{
+  "version": 1,
+  "qubits": [
+    {
+      "id": 0,
+      "initial": 0
+    },
+    {
+      "id": 1,
+      "initial": 0
+    }
+  ],
+  "gates": [
+    {
+      "id": 0,
+      "kind": "H",
+      "qubits": [
+        0
+      ],
+      "degrees": null,
+      "column": 1,
+      "compact_min": 1
+    },
+    {
+      "id": 1,
+      "kind": "CNOT",
+      "qubits": [
+        0,
+        1
+      ],
+      "degrees": null,
+      "column": 2,
+      "compact_min": 1
+    }
+  ]
+}

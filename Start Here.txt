@@ -1,0 +1,20 @@
+量子线路编辑器 · Apple Silicon Mac 版
+
+适用 Apple 芯片 Mac，系统要求 macOS 14 或更新。
+
+1. 把 QuantumCircuitEditor-macos-arm64.zip 复制到 Mac 本机。
+2. 在 Finder 中双击 ZIP 解压，打开 QuantumCircuitEditor.app。
+3. 也可把应用拖到「应用程序」文件夹后打开。
+
+应用内含 arm64 Python、Tkinter、NumPy 和 Pillow，可离线运行。
+示例在 examples 文件夹，使用说明在 Manual.md。旧版线路 JSON 可直接打开。
+macOS 支持 Command + Z 撤销，Command + Shift + Z 或 Command + Y 重做。
+窗口顶部有缩放滑条，三栏边界和线路/结果区边界均可拖动调整。
+
+本包已检查应用结构、arm64 架构和 ZIP 完整性，尚未在 Mac 实机验收。
+此版本未做 Apple Developer ID 签名和公证。macOS 可能要求你确认来源。
+Apple 关于打开未公证应用的说明
+https://support.apple.com/zh-cn/102445
+
+若启动失败，日志位置为
+~/Library/Logs/QuantumCircuitEditor/startup.log

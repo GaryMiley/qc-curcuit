@@ -1,0 +1,181 @@
+{
+  "version": 1,
+  "qubits": [
+    {
+      "id": 0,
+      "initial": 1
+    },
+    {
+      "id": 1,
+      "initial": 1
+    },
+    {
+      "id": 2,
+      "initial": 1
+    }
+  ],
+  "gates": [
+    {
+      "id": 1,
+      "kind": "RX",
+      "qubits": [
+        0
+      ],
+      "degrees": 90.0,
+      "column": 1,
+      "compact_min": 1
+    },
+    {
+      "id": 2,
+      "kind": "RX",
+      "qubits": [
+        1
+      ],
+      "degrees": 90.0,
+      "column": 1,
+      "compact_min": 1
+    },
+    {
+      "id": 3,
+      "kind": "RX",
+      "qubits": [
+        2
+      ],
+      "degrees": 90.0,
+      "column": 1,
+      "compact_min": 1
+    },
+    {
+      "id": 4,
+      "kind": "CZ",
+      "qubits": [
+        0,
+        1
+      ],
+      "degrees": null,
+      "column": 2,
+      "compact_min": 1
+    },
+    {
+      "id": 5,
+      "kind": "RZ",
+      "qubits": [
+        2
+      ],
+      "degrees": 90.0,
+      "column": 2,
+      "compact_min": 1
+    },
+    {
+      "id": 6,
+      "kind": "RX",
+      "qubits": [
+        0
+      ],
+      "degrees": 45.0,
+      "column": 3,
+      "compact_min": 1
+    },
+    {
+      "id": 7,
+      "kind": "RX",
+      "qubits": [
+        1
+      ],
+      "degrees": 45.0,
+      "column": 3,
+      "compact_min": 1
+    },
+    {
+      "id": 8,
+      "kind": "RX",
+      "qubits": [
+        2
+      ],
+      "degrees": 45.0,
+      "column": 3,
+      "compact_min": 1
+    },
+    {
+      "id": 9,
+      "kind": "CZ",
+      "qubits": [
+        1,
+        2
+      ],
+      "degrees": null,
+      "column": 4,
+      "compact_min": 1
+    },
+    {
+      "id": 10,
+      "kind": "RX",
+      "qubits": [
+        0
+      ],
+      "degrees": 90.0,
+      "column": 5,
+      "compact_min": 1
+    },
+    {
+      "id": 11,
+      "kind": "RX",
+      "qubits": [
+        1
+      ],
+      "degrees": 90.0,
+      "column": 5,
+      "compact_min": 1
+    },
+    {
+      "id": 12,
+      "kind": "RX",
+      "qubits": [
+        2
+      ],
+      "degrees": 90.0,
+      "column": 5,
+      "compact_min": 1
+    },
+    {
+      "id": 13,
+      "kind": "RZ",
+      "qubits": [
+        2
+      ],
+      "degrees": 90.0,
+      "column": 6,
+      "compact_min": 1
+    },
+    {
+      "id": 14,
+      "kind": "RX",
+      "qubits": [
+        0
+      ],
+      "degrees": 270.0,
+      "column": 7,
+      "compact_min": 1
+    },
+    {
+      "id": 15,
+      "kind": "RX",
+      "qubits": [
+        1
+      ],
+      "degrees": 270.0,
+      "column": 7,
+      "compact_min": 1
+    },
+    {
+      "id": 16,
+      "kind": "RX",
+      "qubits": [
+        2
+      ],
+      "degrees": 270.0,
+      "column": 7,
+      "compact_min": 1
+    }
+  ]
+}
